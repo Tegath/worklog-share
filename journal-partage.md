@@ -1,6 +1,6 @@
 # Journal de travail
 
-_Simon Van de Meersche · généré le lundi 2 novembre 2026 à 08:03_
+_Simon Van de Meersche · généré le lundi 9 novembre 2026 à 09:41_
 
 > Version partagée : les notes personnelles ne sont pas incluses.
 
@@ -22,6 +22,95 @@ Cette page résume le travail réalisé sur nos projets : ce qui a été livré,
 - **Mnemosyne** — Conseiller d'automatisation (routines, fiches sourcées, installateur 0.2).
 - **Ideta** — Moteur d'IA hybride local/cloud, avec repli automatique entre les deux.
 - **Ops** — Studio vidéo (formats, voix, musique) et infrastructure/Mission Control consolidés.
+
+## lundi 9 novembre 2026
+
+**10 PR fusionnées · 10 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · CRM→MC observability: collision detector + MC contact state + daily report
+- **PR fusionnée** · CRM: contact state + email lease at the top of the establishment fiche
+- **PR fusionnée** · Collision detector used a jsonb operator on json
+- **PR fusionnée** · Collision detector only flags email touchpoints
+- **PR fusionnée** · CRM sync: reconcile activities, reply leases, directory backfill, heartbeat
+- **PR fusionnée** · CRM: lease badge on the call queue, MC engagement timeline, call-marker stats
+- **PR fusionnée** · Reconcile must not rewrite the last-contact timestamp
+- **PR fusionnée** · Stage reconcile must not pass base_at=now
+- **PR fusionnée** · CRM sync: propagate active leases to newly mapped leads
+
+### Multichannel — outreach
+
+- **PR fusionnée** · CRM sync: push email events, retire legacy blocker sweep, keep CRM deferrals
+
+---
+
+## dimanche 8 novembre 2026
+
+**4 PR fusionnées · 4 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · CRM → MC: outcome-driven contact leases (2j/7j/90j/DNC) + pause/cancel + one list per campaign
+- **PR fusionnée** · CRM: call-started lease, reply out of the queue, call-list outcome activities
+
+### Multichannel — outreach
+
+- **PR fusionnée** · Filter conversations by campaign
+- **PR fusionnée** · Engine: defer touchpoints during short CRM contact leases
+
+---
+
+## vendredi 6 novembre 2026
+
+**1 PR fusionnée · 1 PR ouverte**
+
+### Multichannel — outreach
+
+- **PR fusionnée** · Reject multi-line subjects and gate sequence activation on preflight
+
+---
+
+## mercredi 4 novembre 2026
+
+**6 PR fusionnées · 6 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Show today's tasks in a popup on login
+- **PR fusionnée** · Fiche propriétaire (email/DOB) + jours de visite multi-créneaux et 2-4 semaines
+- **PR fusionnée** · Open a 28-day availability window for a listing
+
+### Multichannel — outreach
+
+- **PR fusionnée** · Declare enrichment provider API key fields
+- **PR fusionnée** · Convert synced signals to leads with explicit email
+- **PR fusionnée** · Bench: add B2B enrichment provider benchmark
+
+---
+
+## mardi 3 novembre 2026
+
+**1 PR fusionnée · 1 PR ouverte**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Garde anti double-booking sur les « RDV à valider »
+
+---
+
+## lundi 2 novembre 2026
+
+**4 PR fusionnées · 4 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Patient record completion + practical info on the booking site
+- **PR fusionnée** · Confirm a second booking when the phone already has an upcoming one
+- **PR fusionnée** · Cahier IDR — agenda live, messages, biens, plages de visite, mobile
+- **PR fusionnée** · Admin transcript: show engine clips and silences
+
+---
 
 ## dimanche 1 novembre 2026
 
