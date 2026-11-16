@@ -1,6 +1,6 @@
 # Journal de travail
 
-_Simon Van de Meersche · généré le lundi 9 novembre 2026 à 09:41_
+_Simon Van de Meersche · généré le lundi 16 novembre 2026 à 08:02_
 
 > Version partagée : les notes personnelles ne sont pas incluses.
 
@@ -23,9 +23,46 @@ Cette page résume le travail réalisé sur nos projets : ce qui a été livré,
 - **Ideta** — Moteur d'IA hybride local/cloud, avec repli automatique entre les deux.
 - **Ops** — Studio vidéo (formats, voix, musique) et infrastructure/Mission Control consolidés.
 
+## vendredi 13 novembre 2026
+
+**1 PR fusionnée · 1 PR ouverte**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Growth pages — calculator, 10 comparison/integration pages, referral pilot
+
+---
+
+## jeudi 12 novembre 2026
+
+**1 PR fusionnée · 1 PR ouverte**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Integration pages, comparison pages and partner funnels
+
+---
+
+## mardi 10 novembre 2026
+
+**8 PR fusionnées · 8 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · CRM: a selected call list opens the dense list (no session/time filter)
+- **PR fusionnée** · CRM: chunk large PostgREST .in() queries (496-lead list was 414)
+- **PR fusionnée** · CRM: label the hover phone as mobile or landline
+- **PR fusionnée** · CRM: contact name + role on each call-list row
+- **PR fusionnée** · DB: Treg/LinkedIn decision-maker enrichment for call lists
+- **PR fusionnée** · DB: safe Treg batch resume (skip existing, stop on 402/429)
+- **PR fusionnée** · CRM: restore the Treg contact-search panel on master
+- **PR fusionnée** · Play/pause a call from the admin tables
+
+---
+
 ## lundi 9 novembre 2026
 
-**10 PR fusionnées · 10 PR ouvertes**
+**21 PR fusionnées · 21 PR ouvertes**
 
 ### Elevedia — agents vocaux
 
@@ -38,6 +75,17 @@ Cette page résume le travail réalisé sur nos projets : ce qui a été livré,
 - **PR fusionnée** · Reconcile must not rewrite the last-contact timestamp
 - **PR fusionnée** · Stage reconcile must not pass base_at=now
 - **PR fusionnée** · CRM sync: propagate active leases to newly mapped leads
+- **PR fusionnée** · CRM: choose the call list on /a-appeler (newest list by default)
+- **PR fusionnée** · CRM: order active lists by creation date for the selector default
+- **PR fusionnée** · CRM: show the vertical (Immo/Resto/Medical) on each call list
+- **PR fusionnée** · CRM: restore the hover context card on /a-appeler rows
+- **PR fusionnée** · DB: build real-agency call lists (immo filter + size estimate)
+- **PR fusionnée** · Enrichment: extract team size from the website (agency lead quality)
+- **PR fusionnée** · DB: use the website-extracted team size in the agency list builder
+- **PR fusionnée** · CRM: show manager and verified team size in the call-list hover
+- **PR fusionnée** · DB: default team-size extraction to the opencode-go/DeepSeek pool
+- **PR fusionnée** · DB: repeatable per-vertical lead sourcing (configs + role-aware extraction)
+- **PR fusionnée** · DB: enrich a call list in position order
 
 ### Multichannel — outreach
 
