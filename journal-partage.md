@@ -1,6 +1,6 @@
 # Journal de travail
 
-_Simon Van de Meersche · généré le lundi 16 novembre 2026 à 08:02_
+_Simon Van de Meersche · généré le lundi 14 décembre 2026 à 11:05_
 
 > Version partagée : les notes personnelles ne sont pas incluses.
 
@@ -22,6 +22,217 @@ Cette page résume le travail réalisé sur nos projets : ce qui a été livré,
 - **Mnemosyne** — Conseiller d'automatisation (routines, fiches sourcées, installateur 0.2).
 - **Ideta** — Moteur d'IA hybride local/cloud, avec repli automatique entre les deux.
 - **Ops** — Studio vidéo (formats, voix, musique) et infrastructure/Mission Control consolidés.
+
+## dimanche 13 décembre 2026
+
+**1 PR fusionnée · 1 PR ouverte**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · SEO fiches clients P0 — surface unique (308), sitemaps hygiène, noindex thin, schema types
+
+---
+
+## vendredi 11 décembre 2026
+
+**3 PR fusionnées · 5 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Prestations supplémentaires à la création d'un RDV
+- **PR fusionnée** · Actions serveur après déploiement + heures réelles du jour dans l'agenda
+- **PR fusionnée** · Griser les heures fermées dans la grille agenda
+- **PR ouverte** · Réconcilier SMS Factor, voir les refus bloqués, arrêter les retries
+- **PR ouverte** · Safe for every voice agent, every vertical
+
+---
+
+## jeudi 10 décembre 2026
+
+**7 PR fusionnées · 8 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Medecins: CIM² Sandron — same-day rules, agenda sources, bulk cancel, staff access, booking submenu/prices
+- **PR fusionnée** · Medecins: planifiable resources (technician agenda, public filter, per-resource iCal)
+- **PR ouverte** · CIM² resource SQL inherits clinic working hours
+- **PR fusionnée** · CIM² resource SQL inherits clinic working hours
+- **PR fusionnée** · Collection colors in agenda
+- **PR fusionnée** · Ajouter une prestation depuis un RDV
+- **PR fusionnée** · CIM2 multi-exam prompt uses one book_appointment call
+- **PR fusionnée** · Picker d'ajout de prestation façon Planity
+
+---
+
+## mercredi 9 décembre 2026
+
+**6 PR fusionnées · 8 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Platform admins can manage clinic child tables
+- **PR fusionnée** · 'Qui fait quoi ?' matrix in the agenda
+- **PR fusionnée** · Per-practitioner agenda colors
+- **PR ouverte** · Supabase blackboard + Hermes fleet + HITL
+- **PR fusionnée** · Fold the duplicates banner after two groups
+- **PR fusionnée** · Open-week agenda — hide closed days behind a « fermé » gap
+- **PR ouverte** · QA layer, quality_v2 persistence and admin panel
+- **PR fusionnée** · Wave 1 shared motion, MoreSheet, tabs and vertical fixes
+
+---
+
+## mardi 8 décembre 2026
+
+**4 PR fusionnées · 4 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Medecins: annulations 24/48/toutes + SMS validation
+- **PR fusionnée** · Agenda plein cadre, plein hauteur — refonte de l'espace de travail
+- **PR fusionnée** · Default covers + complete SEO for booking sites
+- **PR fusionnée** · Ship public assets in the booking image
+
+---
+
+## lundi 7 décembre 2026
+
+**1 PR fusionnée · 1 PR ouverte**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Identity, 10-tool MCP gateway and PWA shell
+
+---
+
+## jeudi 3 décembre 2026
+
+**9 PR fusionnées · 9 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · MCP agent surface (read + gated writes)
+- **PR fusionnée** · Mark MCP surfaces live
+- **PR fusionnée** · Re-register workflow
+- **PR fusionnée** · Write tokens + client wiring
+- **PR fusionnée** · Hermes connected
+- **PR fusionnée** · Admin UI for agent tokens and MCP audit
+
+### Momentum OS
+
+- **PR fusionnée** · Momentum core agent surface (read + gated writes)
+- **PR fusionnée** · Mark Momentum MCP live
+- **PR fusionnée** · Write token + smoke
+
+---
+
+## mercredi 2 décembre 2026
+
+**1 PR fusionnée · 2 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Menu-sync cron authentifié via /internal (CRON_SECRET)
+- **PR ouverte** · Cartes santé infra = flotte actuelle (OVH / GEX44 / A6000)
+
+---
+
+## lundi 30 novembre 2026
+
+**1 PR fusionnée · 2 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Extract KB document text on upload for agent context
+- **PR ouverte** · Signed link to manage an appointment from SMS
+
+---
+
+## dimanche 29 novembre 2026
+
+**1 PR fusionnée · 1 PR ouverte**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Knowledge base documents (upload, download, list)
+
+---
+
+## samedi 28 novembre 2026
+
+**7 PR fusionnées · 7 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Retell-like conversation settings + interactions (voice modal, model popover, token tooltip)
+- **PR fusionnée** · Ai-design-check — 0 errors on platform, developers, landing
+- **PR fusionnée** · Contain Quickstart code column at phone widths
+- **PR fusionnée** · Console auth cannot hang the shell (splash loop)
+- **PR fusionnée** · Per-agent model catalogue (EU local + GPT + Claude)
+- **PR fusionnée** · Provider marks, flags and live stats in the agent builder
+- **PR fusionnée** · Portraits for every voice in the agent builder
+
+---
+
+## vendredi 27 novembre 2026
+
+**5 PR fusionnées · 5 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Retell-style agent builder (phase 1)
+- **PR fusionnée** · Dense dark agent studio closer to Retell
+- **PR fusionnée** · Developers branding + light/dark theme + compact agent bar
+- **PR fusionnée** · Full-height dense agent studio
+- **PR fusionnée** · Fleet advanced settings (speech, languages, STT, call)
+
+---
+
+## jeudi 26 novembre 2026
+
+**5 PR fusionnées · 5 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Internal fleet console for dashboard agents
+- **PR fusionnée** · Password reset and change-password flows
+- **PR fusionnée** · Keep all console tabs for staff + one-click project key
+- **PR fusionnée** · Staff console key falls back to the internal project
+- **PR fusionnée** · Auto-connect staff to the internal project
+
+---
+
+## mardi 24 novembre 2026
+
+**2 PR fusionnées · 2 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Retirer les surfaces resto héritées des verticales non-resto
+- **PR fusionnée** · NOTIFY pgrst après migrations platform 0034/0035
+
+---
+
+## lundi 23 novembre 2026
+
+**3 PR fusionnées · 3 PR ouvertes**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Admin businesses page dit « services », plus « restaurants »
+- **PR fusionnée** · Libellés « service » / « établissement » à la place de « restaurant »
+- **PR fusionnée** · Libellés cabinet (médecins) et agence (immo)
+
+---
+
+## mercredi 18 novembre 2026
+
+**1 PR fusionnée · 1 PR ouverte**
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Patient reschedule from the calendar, 24 h cutoff
+
+---
 
 ## vendredi 13 novembre 2026
 
@@ -123,17 +334,17 @@ Cette page résume le travail réalisé sur nos projets : ce qui a été livré,
 
 **6 PR fusionnées · 6 PR ouvertes**
 
-### Elevedia — agents vocaux
-
-- **PR fusionnée** · Show today's tasks in a popup on login
-- **PR fusionnée** · Fiche propriétaire (email/DOB) + jours de visite multi-créneaux et 2-4 semaines
-- **PR fusionnée** · Open a 28-day availability window for a listing
-
 ### Multichannel — outreach
 
 - **PR fusionnée** · Declare enrichment provider API key fields
 - **PR fusionnée** · Convert synced signals to leads with explicit email
 - **PR fusionnée** · Bench: add B2B enrichment provider benchmark
+
+### Elevedia — agents vocaux
+
+- **PR fusionnée** · Show today's tasks in a popup on login
+- **PR fusionnée** · Fiche propriétaire (email/DOB) + jours de visite multi-créneaux et 2-4 semaines
+- **PR fusionnée** · Open a 28-day availability window for a listing
 
 ---
 
